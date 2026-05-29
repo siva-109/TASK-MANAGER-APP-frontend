@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Task Manager</title>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="top-bar">
+      <h1>Task Manager</h1>
+
+      <button id="themeToggle">🌙</button>
+    </div>
+
+    <!-- Progress -->
+    <div class="progress-container">
+      <div id="progressBar"></div>
+    </div>
+
+    <!-- Form -->
+    <form id="taskForm">
+
+      <input
+        type="text"
+        id="taskName"
+        placeholder="Task Name"
+        required
+      />
+
+      <textarea
+        id="taskDesc"
+        placeholder="Task Description"
+        required
+      ></textarea>
+
+      <div class="row">
+
+        <select id="priority">
+          <option value="Low">Low Priority</option>
+          <option value="Medium">Medium Priority</option>
+          <option value="High">High Priority</option>
+        </select>
+
+        <input type="date" id="dueDate" />
+
+      </div>
+
+      <button type="submit">Add Task</button>
+
+    </form>
+
+    <!-- Filter -->
+    <input
+      type="text"
+      id="filterInput"
+      placeholder="Search tasks..."
+    />
+
+    <!-- Task List -->
+    <div id="taskList"></div>
+
+    <!-- Weather -->
+    <div class="weather-card">
+
+      <h2>🌤 Weather Checker</h2>
+
+      <div class="weather-row">
+
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Enter city"
+        />
+
+        <button id="weatherBtn">
+          Get Weather
+        </button>
+
+      </div>
+
+      <div id="weatherResult"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
